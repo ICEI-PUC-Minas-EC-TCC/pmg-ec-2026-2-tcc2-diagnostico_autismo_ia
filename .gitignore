@@ -1,0 +1,11 @@
+venv/
+.venv/
+dataset/
+__pycache__/
+.vscode/
+*.npy
+*.npz
+*.bak
+metadata.csv
+resultados/ica/meta_ica_*
+resultados/ica/cache/
