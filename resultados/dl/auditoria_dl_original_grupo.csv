@@ -1,0 +1,2 @@
+﻿matriz,protocolo,sorteios,AUC,AUC_media,Balanceada,Balanceada_media,Recall TEA,Recall TEA_media,Recall TD,Recall TD_media,F1 TEA,F1 TEA_media,F1 macro,F1 macro_media,corte médio
+original,grupo,3,0.757 ± 0.019,0.7572751322751322,0.709 ± 0.018,0.7094576719576718,0.677 ± 0.052,0.6772486772486772,0.742 ± 0.024,0.7416666666666667,0.735 ± 0.031,0.7345667126231389,0.697 ± 0.023,0.6971881837396167,0.63
