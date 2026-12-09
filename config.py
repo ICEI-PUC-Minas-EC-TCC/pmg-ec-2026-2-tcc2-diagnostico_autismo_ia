@@ -7,7 +7,7 @@ import os
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Caminho onde o dataset ds006780 foi baixado no Disco D:
-DATASET_DIR = r'D:\dataset_tcc\ds006780-download'
+DATASET_DIR = os.environ.get('TCC_DATASET_DIR', r'D:\dataset_tcc\ds006780-download')
 PARTICIPANTS_FILE = os.path.join(DATASET_DIR, 'participants.tsv')
 
 # Dicionário de Paradigmas para Fusão Multi-Paradigma:
