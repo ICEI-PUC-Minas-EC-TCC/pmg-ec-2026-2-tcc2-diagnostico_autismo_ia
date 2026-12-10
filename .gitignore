@@ -1,4 +1,4 @@
-venv/
+﻿venv/
 .venv/
 dataset/
 __pycache__/
@@ -8,4 +8,5 @@ __pycache__/
 *.bak
 metadata.csv
 resultados/ica/meta_ica_*
-resultados/ica/cache/dados_faltantes.csv
+resultados/ica/cache/
+dados_faltantes.csv
