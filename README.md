@@ -1,4 +1,4 @@
-# pmg-ec-2026-2-tcc2-diagnostico_autismo_ia
+# Proposta de Ferramenta Baseada em IA para Auxílio no Diagnóstico do TEA com Base em Exames de EEG
 
 **Proposta de Ferramenta Baseada em IA para Auxílio no Diagnóstico do TEA com Base em Exames de EEG**
 Trabalho de Conclusão de Curso (TCC II) — Engenharia de Computação, PUC Minas.
