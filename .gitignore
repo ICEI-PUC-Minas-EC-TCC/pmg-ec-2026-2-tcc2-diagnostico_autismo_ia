@@ -8,4 +8,4 @@ __pycache__/
 *.bak
 metadata.csv
 resultados/ica/meta_ica_*
-resultados/ica/cache/
+resultados/ica/cache/dados_faltantes.csv
